@@ -9,6 +9,11 @@ Group:		Development/Python
 Url:		https://www.chipx86.com/wiki/Libsexy#sexy-python
 Source0:	%{oname}-%{version}.tar.bz2
 Patch0:		sexy-python-0.1.9-link.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(libsexy)
 BuildRequires:	pkgconfig(pygtk-2.0)
 BuildRequires:	pkgconfig(python2)
