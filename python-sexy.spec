@@ -28,7 +28,7 @@ and working around the limitations of the widgets.
 
 %prep
 %setup -qn %{oname}-%{version}
-%patch0 -p0
+%patch 0 -p0
 
 %build
 export PYTHON=%{__python2}
